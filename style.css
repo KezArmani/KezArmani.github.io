@@ -1,0 +1,35 @@
+body{background:#071326;color:#f5faff;font:18px/1.6 system-ui;margin:auto;width:min(90%,1080px)}
+nav,header{display:flex;align-items:center;gap:3vw}nav{padding:26px 0;font-size:clamp(13px,2vw,16px)}strong{margin-right:auto}
+a,small{color:#67ebd5}a{text-underline-offset:5px}nav a,.button{text-decoration:none}a:hover{color:white}
+header,section,details{border-top:1px solid #29405a}header,section{padding:55px 0}
+canvas{width:44%;background:radial-gradient(ellipse,#103970,transparent 70%)}
+h1,h2{letter-spacing:-.055em;line-height:1.1;margin:16px 0 25px}h1{font-size:clamp(44px,6vw,82px)}h2{font-size:40px}
+p{color:#bdcde1;max-width:68ch}small{font:13px monospace;letter-spacing:2px}
+.button{background:#65ebd4;color:#071326;padding:12px 22px;display:inline-block;border-radius:8px;font-weight:bold;margin-top:15px}.button:hover{background:white;color:#071326}
+details{padding:20px 0}summary{cursor:pointer;font-weight:600;font-size:21px}summary::marker{color:#67ebd5}
+@media(max-width:700px){header{flex-direction:column}canvas{width:72%}section{padding:35px 0}}
+.cv{display:inline-block;margin:12px}
+article{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:5%;padding:36px 0;border-top:1px solid #29405a}
+article img{display:block;width:100%;max-height:365px;object-fit:contain;border-radius:12px}
+article div a{display:inline-block;margin:5px 14px 5px 0;font-size:16px}
+h3{font-size:clamp(25px,3vw,36px);line-height:1.1;margin:12px 0}
+.scores{background:#102642;padding:20px;border-radius:12px;font-size:15px;line-height:2.4}
+meter{width:50%}
+@media(max-width:760px){article{grid-template-columns:1fr;gap:24px}header{flex-direction:column}}
+
+article a[href$=".html"],.cv{padding:9px 14px;border:1px solid #67ebd5;border-radius:7px;text-decoration:none;font-weight:600}
+.viewer{width:100%;max-width:none;height:100vh;height:100dvh;display:flex;flex-direction:column}
+.viewer nav{padding:14px 3%;justify-content:space-between;background:#071326;gap:4px;font-size:clamp(12px,2vw,16px)}
+.viewer nav a:first-child{background:#67ebd5;color:#071326;border-radius:6px;padding:9px;font-weight:bold}
+.viewer iframe{border:0;width:100%;flex:1}
+.viewer main{display:none;overflow:auto}
+.viewer img{width:100%}
+@media(max-width:800px),(pointer:coarse){.viewer iframe{display:none}.viewer main{display:block}}
+
+.pending{font-size:16px;margin:8px 0}.pending a{margin:0}
+
+.portrait{position:relative;flex:0 0 45%;aspect-ratio:1.19;display:grid;place-items:center;isolation:isolate}
+.portrait canvas{position:absolute;width:112%;height:100%;z-index:-1;left:-6%;top:0}
+.portrait img{display:block;width:65%;aspect-ratio:1;object-fit:cover;object-position:center 70%;border-radius:50%;padding:6px;background:#071326;border:2px solid #65ebd4;box-shadow:0 0 0 9px #071326bf,0 0 48px #42e1dd55}
+header{overflow:clip}
+@media(max-width:760px){.portrait{width:min(100%,390px);flex:none;order:-1}header{padding:24px 0 40px;gap:24px}}
